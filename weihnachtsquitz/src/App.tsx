@@ -3,9 +3,12 @@ import QuizContainer from './QuizContainer'
 
 function App() {
   return (
-    <div className="h-screen w-screen bg-gradient-to-b from-red-900 to-green-800 text-white">
+    <div className="h-dvh w-screen overflow-hidden bg-[url(background.jpg)] bg-cover">
+      <div className="h-full w-full overflow-hidden bg-black/30 text-white">
       <QuizContainer />
-    </div> 
+      </div> 
+    </div>
+    
   )
 }
 
